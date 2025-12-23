@@ -14,9 +14,6 @@ With a well-written runfile, users can select your game from the SSUI gallery, t
 
 Runfiles are stored as `run<GameName>.ssui` (e.g., `runStationeers.ssui`) in the SSUI runfiles folder.
 
-> [!IMPORTANT]
-> The game's identifier (`meta.name`) **must exactly match** the `<GameName>` part of the filename (starts with uppercase, alphanumeric only, no spaces).
-
 ## Runfiles Documentation
 - [Home](https://github.com/SteamServerUI/runfiles/wiki)
 - [Getting started](https://github.com/SteamServerUI/runfiles/wiki/Getting-started)
