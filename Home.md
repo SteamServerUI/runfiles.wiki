@@ -31,6 +31,9 @@ Runfiles are stored as `run<GameName>.ssui` (e.g., `runStationeers.ssui`) in the
 - [Full Example](https://github.com/SteamServerUI/runfiles/wiki/Full-Runfile-Example)
 - [Actual runfiles](https://github.com/SteamServerUI/runfiles/)
 
+### The Runfile gallery
+- [Contributing to the runfile gallery](https://github.com/SteamServerUI/runfiles/blob/main/CONTRIBUTING.md)
+
 
 ## Why Write a Runfile?
 
