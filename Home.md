@@ -25,6 +25,7 @@ Runfiles are stored as `run<GameName>.ssui` (e.g., `runStationeers.ssui`) in the
 - Allows sharing via the future Runfile Gallery
 
 ## Quick Example (Minimal Valheim)
+See [the full example](https://github.com/SteamServerUI/runfiles/wiki/Full-Runfile-Example) for further information
 
 ```json
 {
