@@ -15,5 +15,5 @@
 - [Full Example](https://github.com/SteamServerUI/runfiles/wiki/Full-Runfile-Example)
 - [Actual runfiles](https://github.com/SteamServerUI/runfiles/)
 
-### The runfile gallery
-- [Contributing to the runfile gallery](https://github.com/SteamServerUI/runfiles/wiki/The-runfile-gallery-%E2%80%90-Contributing)
+### The Runfile gallery
+- [Contributing to the runfile gallery](https://github.com/SteamServerUI/runfiles/blob/main/CONTRIBUTING.md)
