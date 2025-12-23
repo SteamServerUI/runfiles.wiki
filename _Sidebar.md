@@ -1,5 +1,5 @@
 ## Runfiles Documentation
-- [Home](https://github.com/SteamServerUI/runfiles/wiki/Runfiles)
+- [Home](https://github.com/SteamServerUI/runfiles/wiki)
 - [Getting started](https://github.com/SteamServerUI/runfiles/wiki/Getting-started)
 - [Best Practices](https://github.com/SteamServerUI/runfiles/wiki/Best-practises)
 
