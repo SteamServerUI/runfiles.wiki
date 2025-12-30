@@ -2,6 +2,7 @@
 - [Home](https://github.com/SteamServerUI/runfiles/wiki)
 - [Getting started](https://github.com/SteamServerUI/runfiles/wiki/Getting-started)
 - [Best Practices](https://github.com/SteamServerUI/runfiles/wiki/Best-practises)
+- [**Outdated** Short Documentaion](https://github.com/SteamServerUI/runfiles/wiki/Short-Documentation-(outdated,-but-still-helpful))
 
 ### Core Structure
 - [Core Fields Reference](https://github.com/SteamServerUI/runfiles/wiki/Core-Structure)
